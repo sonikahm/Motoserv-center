@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  <style media="screen">
+    .jumbotron {
+      margin-top: 0px;
+      margin-bottom: 0px;
+      font-family: 'Times New Roman', Times, serif;
+      background: linear-gradient(to right, #746a6a, #2d2e30);
+      color: white;
+    }
+
+    .jumbotron h1 {
+      text-align: center;
+    }
+
+    .alert {
+      margin: 0px;
+      background: linear-gradient(to right, #746a6a, #2d2e30);
+      color: white;
+      font-family: 'Times New Roman', Times, serif;
+    }
+    body{
+      background: linear-gradient(to right, #746a6a, #2d2e30);
+    }
+  </style>
+
+  <title></title>
+</head>
+
+<body>
+
+  {% include "vehicle/navbar.html" %}
+  <br><br>
+  <center>
+    <h3 class='alert' style="margin-bottom:0px;"><b>About Us !</b></h3>
+  </center>
+  <div class="jumbotron" style="margin-bottom: 0px;margin-top: 0px;">
+    <h1 class="display-4">Hello Rider</h1>
+    <p class="lead">A genuine solution to vehicle problems</p>
+    <p>Explore our Website.</p>
+    <p class="lead">
+      <a class="btn btn-primary btn-lg" href="/" role="button">HOME</a>
+    </p>
+  </div>
+ 
+  {% include "vehicle/footer.html" %}
+</body>
+
+</html>
